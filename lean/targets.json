@@ -9,5 +9,34 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261215-160344-F783-ThreeColorFailureOfPrimeAccessibility",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "f897fe829315c49010ebb519090ad96670792615fd3b5e3c5ea50e6c55a3c576",
+      "source": {
+        "revision": "7f6be8cf045898443a6f1204322628aa8b8b0a13",
+        "path": "README.md",
+        "sha256": "e19bae627e09aa313747db2c87f2af2ce46244629bf1ad5717ed9610096fa883",
+        "authors": [
+          "Bruce M. Landman",
+          "Aaron Robertson"
+        ],
+        "locator": "Open Problem Garden, node 1797, Discussion, second paragraph [LR2], with the definition in the first paragraph",
+        "prior_credit": "The Garden cites the book of Bruce M. Landman and Aaron Robertson. Their paper on special gaps gives a direct three-color construction."
+      },
+      "reading": {
+        "en": {
+          "statement": "There is a coloring of the positive integers with three available colors and an integer $k\\ge 2$ for which no strictly increasing sequence of $k$ positive integers of one color has all successive differences prime.",
+          "title": "Three colors can bound the length of monochromatic sequences with prime gaps",
+          "value": "One coloring must prevent every sequence of some fixed length. Together with the two-color theorem this determines the exact accessibility degree."
+        },
+        "zh": {
+          "statement": "存在正整数的一种三染色和整数 $k\\ge 2$，使得任意同色的严格递增的 $k$ 个正整数中，至少有一个相邻差不是素数。",
+          "title": "三染色可以限制同色素数差序列的长度",
+          "value": "同一种染色要排除某个固定长度的全部同色序列。结合二染色定理，这就能确定素数集的可达度。"
+        }
+      }
+    }
+  }
 }
