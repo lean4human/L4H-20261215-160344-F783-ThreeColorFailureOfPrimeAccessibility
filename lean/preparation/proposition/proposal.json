@@ -1,0 +1,106 @@
+{
+  "clauses": [
+    {
+      "excerpt": "not 3-accessible",
+      "id": "palette",
+      "lean_fragment": "¬ (∀ c : ℕ → Fin 3",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "for any $ k\\in \\mathbb{N}\\backslash \\{ 1\\} $",
+      "id": "length",
+      "lean_fragment": "∀ k : ℕ, 2 ≤ k →",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "a monochromatic sequence",
+      "id": "sequence",
+      "lean_fragment": "∀ i < k, 0 < x i ∧ c (x i) = a",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "for all $ i\\in \\{ 1,\\ldots ,k-1\\} $",
+      "id": "adjacency",
+      "lean_fragment": "∀ i : ℕ, i + 1 < k →",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "$ x_{i+1}-x_i\\in S $",
+      "id": "gaps",
+      "lean_fragment": "x i < x (i + 1) ∧ Nat.Prime (x (i + 1) - x i)",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "set of primes",
+      "id": "primes",
+      "lean_fragment": "Nat.Prime (x (i + 1) - x i)",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "written-result",
+  "producer_operation": "site-publication-7f6be8cf045898443a6f1204322628aa8b8b0a13",
+  "reading": {
+    "en": {
+      "contribution": "One coloring must prevent every sequence of some fixed length. Together with the two-color theorem this determines the exact accessibility degree.",
+      "credit": "The Garden cites the book of Bruce M. Landman and Aaron Robertson. Their paper on special gaps gives a direct three-color construction.",
+      "motivation": "The positive two-color result raises the question of how few colors can impose a finite bound.",
+      "statement": "There is a coloring of the positive integers with three available colors and an integer $k\\ge 2$ for which no strictly increasing sequence of $k$ positive integers of one color has all successive differences prime.",
+      "title": "Three colors can bound the length of monochromatic sequences with prime gaps"
+    },
+    "zh": {
+      "contribution": "同一种染色要排除某个固定长度的全部同色序列。结合二染色定理，这就能确定素数集的可达度。",
+      "credit": "原页引用了 Bruce M. Landman 和 Aaron Robertson 的专著。两人在研究特殊间隔的论文中给出了直接的三染色构造。",
+      "motivation": "二染色能保证任意长的同色序列。再增加一种颜色，能否给所有这样的序列设定统一上界？",
+      "statement": "存在正整数的一种三染色和整数 $k\\ge 2$，使得任意同色的严格递增的 $k$ 个正整数中，至少有一个相邻差不是素数。",
+      "title": "三染色可以限制同色素数差序列的长度"
+    }
+  },
+  "repository": "lean4human/L4H-20261215-160344-F783-ThreeColorFailureOfPrimeAccessibility",
+  "review_scope": {
+    "boundary_cases": "Length two requires one step. Unused colors are allowed. Steps are strictly positive and the value at zero of the coloring is irrelevant.",
+    "correspondence": {
+      "conclusion": "The outer negation is equivalent classically to one coloring and one length admitting no witness.",
+      "correspondence": "Positions one through k correspond to indices zero through k minus one. Every finite witness extends arbitrarily after its last term. Restriction recovers exactly the finite conditions. Strict increase makes natural subtraction exact. Prefixes of a longer witness satisfy the shorter requirements.",
+      "definitions": "Colors need not all be used. Only successive differences must be prime, and those differences may vary. The terms themselves need not be prime.",
+      "hypotheses": "Every coloring of the positive integers extends to zero arbitrarily, and every total coloring restricts back. Only positive arguments are tested.",
+      "reviewer": "site-review-RjDyWB-gtLjQnt0BKPyLqh0lSK82LOssySmifp95awc",
+      "scope": "The source negates the entire accessibility property. No particular optimal forbidden length is specified.",
+      "source_statement": "There is a coloring of the positive integers with three available colors and an integer $k\\ge 2$ for which no strictly increasing sequence of $k$ positive integers of one color has all successive differences prime."
+    },
+    "dependencies": "Mathlib.Data.Nat.Prime.Basic supplies Nat.Prime. No accessibility or enumeration result is assumed.",
+    "domains": "Colors are the elements of Fin 3. Terms are strictly positive naturals. Lengths are naturals at least two.",
+    "nonvacuity": "A constant coloring allows chains with step two of every length. A genuine obstruction therefore requires a different coloring.",
+    "preparer": "site-publication-7f6be8cf045898443a6f1204322628aa8b8b0a13",
+    "reviewer": "site-review-RjDyWB-gtLjQnt0BKPyLqh0lSK82LOssySmifp95awc",
+    "source_sha256": "e19bae627e09aa313747db2c87f2af2ce46244629bf1ad5717ed9610096fa883",
+    "target_digest": "f897fe829315c49010ebb519090ad96670792615fd3b5e3c5ea50e6c55a3c576"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Bruce M. Landman",
+      "Aaron Robertson"
+    ],
+    "locator": "Open Problem Garden, node 1797, Discussion, second paragraph [LR2], with the definition in the first paragraph",
+    "path": "README.md",
+    "prior_credit": "The Garden cites the book of Bruce M. Landman and Aaron Robertson. Their paper on special gaps gives a direct three-color construction.",
+    "revision": "7f6be8cf045898443a6f1204322628aa8b8b0a13",
+    "sha256": "e19bae627e09aa313747db2c87f2af2ce46244629bf1ad5717ed9610096fa883"
+  },
+  "source_digest": "e19bae627e09aa313747db2c87f2af2ce46244629bf1ad5717ed9610096fa883",
+  "sources": {
+    "README.md": {
+      "sha256": "e19bae627e09aa313747db2c87f2af2ce46244629bf1ad5717ed9610096fa883"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib.Data.Nat.Prime.Basic\n\ndef wishpool_target_prop : Prop :=\n  ¬ (∀ c : ℕ → Fin 3, ∀ k : ℕ, 2 ≤ k →\n    ∃ (x : ℕ → ℕ) (a : Fin 3),\n      (∀ i < k, 0 < x i ∧ c (x i) = a) ∧\n      ∀ i : ℕ, i + 1 < k →\n        x i < x (i + 1) ∧ Nat.Prime (x (i + 1) - x i))\n",
+    "state": "preparing",
+    "target_digest": "f897fe829315c49010ebb519090ad96670792615fd3b5e3c5ea50e6c55a3c576"
+  },
+  "target_id": "proposition"
+}
