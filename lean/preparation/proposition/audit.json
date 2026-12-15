@@ -1,0 +1,85 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "Nine terms suffice for the parity classes to meet a multiple of nine.",
+      "clause": "palette",
+      "conclusion": "Unused labels are allowed even for constant assignments.",
+      "definitions": "The finite codomain gives the available color labels.",
+      "dependencies": "Restriction to positive arguments preserves all tested colors.",
+      "hypotheses": "All terms in the excluded sequence must have one color.",
+      "nonvacuity": "Multiples of nine and the two remaining parity classes give an explicit coloring.",
+      "quantifiers": "The universal three color assertion is negated as a whole.",
+      "scope_and_credit": "The obstruction is specific to allowing three colors.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Nine terms suffice for the parity classes to meet a multiple of nine.",
+      "clause": "length",
+      "conclusion": "One failing length suffices under the outer negation.",
+      "definitions": "The natural length begins at two and is unbounded above.",
+      "dependencies": "Singletons are automatic and do not affect accessibility.",
+      "hypotheses": "All terms in the excluded sequence must have one color.",
+      "nonvacuity": "Multiples of nine and the two remaining parity classes give an explicit coloring.",
+      "quantifiers": "The universal three color assertion is negated as a whole.",
+      "scope_and_credit": "The obstruction is specific to allowing three colors.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Nine terms suffice for the parity classes to meet a multiple of nine.",
+      "clause": "sequence",
+      "conclusion": "Every selected term has the same witnessed color.",
+      "definitions": "A function on naturals encodes a finite initial segment.",
+      "dependencies": "Values beyond the requested length may be filled arbitrarily.",
+      "hypotheses": "All terms in the excluded sequence must have one color.",
+      "nonvacuity": "Multiples of nine and the two remaining parity classes give an explicit coloring.",
+      "quantifiers": "The universal three color assertion is negated as a whole.",
+      "scope_and_credit": "The obstruction is specific to allowing three colors.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Nine terms suffice for the parity classes to meet a multiple of nine.",
+      "clause": "adjacency",
+      "conclusion": "The last selected term has no extra successor constraint.",
+      "definitions": "A step is tested when the next index is still inside the segment.",
+      "dependencies": "Zero indexing gives exactly one fewer step than terms.",
+      "hypotheses": "All terms in the excluded sequence must have one color.",
+      "nonvacuity": "Multiples of nine and the two remaining parity classes give an explicit coloring.",
+      "quantifiers": "The universal three color assertion is negated as a whole.",
+      "scope_and_credit": "The obstruction is specific to allowing three colors.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Nine terms suffice for the parity classes to meet a multiple of nine.",
+      "clause": "gaps",
+      "conclusion": "Successive gaps are genuinely positive integers.",
+      "definitions": "The strict order compares consecutive selected terms.",
+      "dependencies": "Strict growth prevents natural subtraction from truncating a negative difference.",
+      "hypotheses": "All terms in the excluded sequence must have one color.",
+      "nonvacuity": "Multiples of nine and the two remaining parity classes give an explicit coloring.",
+      "quantifiers": "The universal three color assertion is negated as a whole.",
+      "scope_and_credit": "The obstruction is specific to allowing three colors.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Nine terms suffice for the parity classes to meet a multiple of nine.",
+      "clause": "primes",
+      "conclusion": "Prime values are required for gaps and not for the terms.",
+      "definitions": "The primality predicate is applied to each difference.",
+      "dependencies": "The usual natural prime predicate excludes zero and one.",
+      "hypotheses": "All terms in the excluded sequence must have one color.",
+      "nonvacuity": "Multiples of nine and the two remaining parity classes give an explicit coloring.",
+      "quantifiers": "The universal three color assertion is negated as a whole.",
+      "scope_and_credit": "The obstruction is specific to allowing three colors.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "3f45ac0772a96c57752822e7fa7e6679edf20f3635844f00ed6a02a8c4aa6e3b",
+  "repository": "lean4human/L4H-20261215-160344-F783-ThreeColorFailureOfPrimeAccessibility",
+  "reviewer_operation": "site-review-RjDyWB-gtLjQnt0BKPyLqh0lSK82LOssySmifp95awc",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The obstruction is specific to allowing three colors. All terms in the excluded sequence must have one color. Two multiples of nine cannot have prime difference. In either remaining color only a step of two is possible and nine terms would hit a multiple of nine.",
+  "source_digest": "e19bae627e09aa313747db2c87f2af2ce46244629bf1ad5717ed9610096fa883",
+  "target_id": "proposition"
+}
